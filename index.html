@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrick Star - Discord bot for voice, leveling and community</title>
+  <meta name="description" content="Clean Discord bot for voice, leveling and community.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f78fb3' d='M12 2l2.8 6.6 7.2.6-5.5 4.7 1.7 7.1-6.2-3.8L5.8 21l1.7-7.1L2 9.2l7.2-.6z'/%3E%3C/svg%3E">
+  <meta property="og:title" content="Patrick Star Bot" />
+  <meta property="og:description" content="Clean Discord Bot for Voice, Leveling &amp; Community." />
+  <meta property="og:url" content="https://indomiegorengsatu.github.io/patrickstar/" />
+  <meta property="og:image" content="https://indomiegorengsatu.github.io/patrickstar/assets/og-preview.jpg" />
+  <meta name="theme-color" content="#ff85a2" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6.6 7.2.6-5.5 4.7 1.7 7.1-6.2-3.8L5.8 21l1.7-7.1L2 9.2l7.2-.6z"/></svg>
+      PATRICK STAR BOT
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#status">Status</a>
+      <a href="docs.html">Docs</a>
+    </nav>
+    <a class="btn primary small" data-invite href="#">Invite Bot</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>PATRICK STAR</h1>
+      <p>Clean Discord Bot for Voice, Leveling &amp; Community</p>
+      <div class="actions">
+        <a class="btn primary" data-invite href="#">Add to Discord</a>
+        <a class="btn" href="#commands">Explore Commands</a>
+      </div>
+      <dl class="status" id="status" aria-live="polite"></dl>
+    </section>
+
+    <section id="features">
+      <h2>Cards your members will want to share</h2>
+      <div class="previews">
+        <figure>
+          <button type="button" class="zoom" data-caption="Welcome card" aria-label="Enlarge Welcome card"><img src="assets/preview-welcome.png" alt="Welcome card with a member avatar on a night sky background" loading="lazy"></button>
+          <figcaption><h3>Welcome card</h3><p>Greet new members with their avatar, member number and your own message.</p></figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="zoom" data-caption="Voice stats" aria-label="Enlarge Voice stats"><img src="assets/preview-voice.png" alt="Voice activity chart with total time and top channels" loading="lazy"></button>
+          <figcaption><h3>Voice stats</h3><p>Weekly to all-time charts, favorite channels and a server leaderboard.</p></figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="zoom" data-caption="Rank card" aria-label="Enlarge Rank card"><img src="assets/rank-card.png" alt="Rank card with level, XP bar, rank and badges" loading="lazy"></button>
+          <figcaption><h3>Rank card</h3><p>Level, XP progress, server rank, coins and earned badges.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="commands">
+      <h2>Commands</h2>
+      <p class="hint">Use <code>/</code> or your server prefix.</p>
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filter commands"></div>
+        <input type="search" class="search" id="search" placeholder="Search commands..." aria-label="Search commands">
+      </div>
+      <ul class="commands" id="list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year"></span> Patrick Star Bot</span>
+    <a data-repo="" href="#">GitHub repository</a>
+  </footer>
+  <dialog id="lightbox" aria-label="Image preview">
+    <button type="button" class="close" aria-label="Close">&times;</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+  </dialog>
+  <div class="toast" id="toast" role="status">Copied! &check;</div>
+  <script src="script.js"></script>
+</body>
+</html>

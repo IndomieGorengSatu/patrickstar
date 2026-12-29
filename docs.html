@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs - Patrick Star Bot</title>
+  <meta name="theme-color" content="#ff85a2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f78fb3' d='M12 2l2.8 6.6 7.2.6-5.5 4.7 1.7 7.1-6.2-3.8L5.8 21l1.7-7.1L2 9.2l7.2-.6z'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6.6 7.2.6-5.5 4.7 1.7 7.1-6.2-3.8L5.8 21l1.7-7.1L2 9.2l7.2-.6z"/></svg>
+      PATRICK STAR BOT <span class="tag">/ Docs</span>
+    </a>
+    <input type="search" class="search docs-search" id="docs-search" placeholder="Search documentation... (Ctrl + K)" aria-label="Search documentation">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#commands">Commands</a>
+      <a href="index.html#status">Status</a>
+    </nav>
+    <a class="btn primary small" data-invite href="#">Invite Bot</a>
+  </header>
+  <div class="docs">
+    <aside class="side"><div>
+      <p>GETTING STARTED</p>
+      <a href="#overview">Overview</a><a href="#installation">Installation</a><a href="#quick-setup">Quick Setup</a>
+      <p>CORE FEATURES</p>
+      <a href="#leveling">Leveling &amp; Rank Cards</a><a href="#voice">Temp Voice Channels</a><a href="#economy">Economy &amp; Badges</a><a href="#moderation">Moderation</a>
+      <p>HELP &amp; FAQ</p>
+      <a href="#faq" class="active">General FAQ</a><a href="#troubleshooting">Troubleshooting</a><a href="#support">Contact Support</a>
+    </div></aside>
+    <main class="content" id="faq">
+      <div class="crumbs">Docs &rsaquo; FAQ &rsaquo; General FAQ</div>
+      <h1>Frequently Asked Questions</h1>
+      <p class="lead">Answers about Patrick Star setup, commands and availability.</p>
+      <article class="faq highlight" data-entry>
+        <h2>Why is the bot sometimes Offline?</h2>
+        <p>Patrick Star currently runs on a personal Ubuntu PC on a schedule, not on a 24/7 cloud server. It may be offline during PC maintenance, system updates or nightly rest hours. Its status is updated automatically by a heartbeat every 5 minutes.</p>
+        <span class="pill">Local Hosting Note</span>
+      </article>
+      <article class="faq" id="leveling-faq" data-entry><h3>How do I set up leveling cards?</h3><p>Members get a card with <code>/rank</code> without any setup. Admins can add role rewards with <code>/levelrole add</code>, pick the level up channel with <code>/levelchannel</code> and boost XP with <code>/xpboost</code>. Anyone can change their card background with <code>/setbg</code>.</p></article>
+      <article class="faq" id="tempvoice-faq" data-entry><h3>Can I customize Temp Voice channels?</h3><p>Yes. After an admin runs <code>/setup</code>, members join the Creator Channel to get their own room. The owner can rename it, limit users, lock, hide and more with the interface buttons.</p></article>
+      <article class="faq" id="commands-faq" data-entry><h3>Where can I find all commands?</h3><p>Type <code>/help</code> in your server, or see the <a class="tag" href="index.html#commands">commands on the home page</a>.</p></article>
+      <h2 class="group">Getting started</h2>
+      <article class="faq" id="overview" data-entry><h3>Overview</h3><p>Patrick Star is a Discord bot for voice stats, leveling, temporary voice channels, economy and community tools.</p></article>
+      <article class="faq" id="installation" data-entry><h3>Installation</h3><p><a class="tag" data-invite href="#">Invite the bot</a> to a server where you have Manage Server, then keep its role above any role it should give.</p></article>
+      <article class="faq" id="quick-setup" data-entry><h3>Quick Setup</h3><p>Run <code>/setup</code> for voice rooms and <code>/welcomeset</code> for welcome cards.</p></article>
+      <h2 class="group">Core features</h2>
+      <article class="faq" id="leveling" data-entry><h3>Leveling &amp; Rank Cards</h3><p>Chat, voice, mini games and <code>/daily</code> give XP. Check your card with <code>/rank</code>.</p></article>
+      <article class="faq" id="voice" data-entry><h3>Temp Voice Channels</h3><p>Empty rooms are removed automatically. Admins can post the controls with <code>/voicepanel</code>.</p></article>
+      <article class="faq" id="economy" data-entry><h3>Economy &amp; Badges</h3><p>Earn coins by being active, spend them with <code>/shop</code> and <code>/buy</code>, and track badges with <code>/achievements</code>.</p></article>
+      <article class="faq" id="moderation" data-entry><h3>Moderation</h3><p><code>/warn</code>, <code>/timeout</code>, <code>/kick</code>, <code>/ban</code> and <code>/automod</code> for invites, spam and mass mentions.</p></article>
+      <h2 class="group">Help</h2>
+      <article class="faq" id="troubleshooting" data-entry><h3>Troubleshooting</h3><p>If slash commands are missing, restart Discord and check the Use Application Commands permission. If the bot is silent, check the status on the home page.</p></article>
+      <article class="faq" id="support" data-entry><h3>Contact Support</h3><p>Open an issue on <a class="tag" data-repo="/issues" href="#">GitHub</a>. Never post tokens or private data there.</p></article>
+      <p id="no-results" class="lead" hidden>No results. Try another word.</p>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
